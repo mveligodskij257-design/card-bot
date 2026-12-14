@@ -191,7 +191,7 @@ async def perform_inventory(user_id: int, user_name: str, message: types.Message
 @dp.message(Command("start"))
 async def cmd_start(message: types.Message):
     await message.answer(
-        f"Привет, <b>{message.from_user.first_name}</b>! Используй команды в меню Telegram для взаимодействия с ботом.",
+        f"Привет, <b>{message.from_user.first_name}</b>! иди нахуй!",
         parse_mode="HTML",
         reply_to_message_id=message.message_id
     )
